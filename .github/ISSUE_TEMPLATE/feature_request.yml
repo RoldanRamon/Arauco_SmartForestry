@@ -1,0 +1,45 @@
+name: 🚀 Feature Request
+description: Propose a new feature, dashboard metric, or API integration
+title: "[FEAT]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por sugerir uma melhoria para o Arauco SmartForestry!
+  - type: input
+    id: feature-title
+    attributes:
+      label: Título do Recurso
+      description: Resumo conciso da funcionalidade.
+      placeholder: ex: Integração direta com Power BI DirectQuery
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: Módulo Afetado
+      options:
+        - "API MaxiFleet (REST / Sync)"
+        - "Parser StanForD (MOM / FPR / HPR / PIN)"
+        - "Dashboard Streamlit (UI / Gráficos)"
+        - "Exportação de Dados / BI"
+        - "Outro"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição Detalhada
+      description: Explique o problema de negócio ou a melhoria desejada.
+      placeholder: Descreva como essa funcionalidade deve se comportar...
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Valor de Negócio / Benefício
+      description: Qual o ganho operacional para Arauco / Komatsu?
+      placeholder: ex: Redução no tempo de coleta manual de arquivos MOM...
+    validations:
+      required: false

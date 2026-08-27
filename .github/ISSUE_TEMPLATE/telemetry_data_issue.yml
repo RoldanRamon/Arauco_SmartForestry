@@ -1,0 +1,35 @@
+name: 🌲 Telemetry & StanForD Data Discrepancy
+description: Report calculation discrepancies in StanForD 2010 variables (horimeter, volume, downtime)
+title: "[DATA]: "
+labels: ["bug", "data-discrepancy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Utilize este formulário para divergências de cálculo entre o SmartForestry e o MaxiFleet/MaxiXplorer.
+  - type: input
+    id: machine-chassis
+    attributes:
+      label: Chassi / Modelo da Máquina
+      placeholder: ex: 931XC #501234
+    validations:
+      required: true
+  - type: dropdown
+    id: stanford-type
+    attributes:
+      label: Tipo de Arquivo StanForD
+      options:
+        - "MOM (.mom - Monitoramento Operacional)"
+        - "FPR (.fpr - Produção Forwarder)"
+        - "HPR (.hpr - Produção Harvester)"
+    validations:
+      required: true
+  - type: textarea
+    id: expected-vs-actual
+    attributes:
+      label: Valor Esperado vs Valor Calculado
+      placeholder: |
+        Esperado: Horímetro 12.500 horas, 45 m³
+        Calculado: Horímetro 12.480 horas, 42 m³
+    validations:
+      required: true

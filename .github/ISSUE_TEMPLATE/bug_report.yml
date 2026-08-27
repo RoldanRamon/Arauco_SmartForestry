@@ -1,0 +1,47 @@
+name: 🐛 Bug Report
+description: Report a bug, parsing crash, or unexpected behavior
+title: "[BUG]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Relate problemas encontrados no dashboard ou no processamento de telemetria.
+  - type: input
+    id: bug-summary
+    attributes:
+      label: Resumo do Erro
+      placeholder: ex: Erro de chave ausente ao parsear FPR sem DeliveryDefinition
+    validations:
+      required: true
+  - type: dropdown
+    id: file-type
+    attributes:
+      label: Tipo de Arquivo / Origem
+      options:
+        - "MOM (Operational Monitoring)"
+        - "FPR (Forwarded Production)"
+        - "HPR (Harvested Production)"
+        - "PIN (Product Instruction)"
+        - "MaxiFleet REST API"
+        - "Streamlit UI / Gráficos"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para Reproduzir
+      placeholder: |
+        1. Carregar arquivo 'sample.fpr'
+        2. Clicar na aba 'Operação & Produção'
+        3. Visualizar erro...
+    validations:
+      required: true
+  - type: textarea
+    id: traceback
+    attributes:
+      label: Log de Erro / Traceback
+      placeholder: Cole o stack trace aqui...
+      render: shell
+    validations:
+      required: false

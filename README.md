@@ -3,8 +3,10 @@
 [![Python Version](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![Streamlit App](https://img.shields.io/badge/streamlit-1.30%2B-FF4B4B.svg)](https://streamlit.io/)
 [![Standard](https://img.shields.io/badge/StanForD-2010-green.svg)](https://www.skogforsk.se/stanford2010)
+[![GitHub Release](https://img.shields.io/github/v/release/RoldanRamon/Arauco_SmartForestry?color=orange)](https://github.com/RoldanRamon/Arauco_SmartForestry/releases)
+[![GitHub Projects](https://img.shields.io/badge/Roadmap-PROJECTS.md-purple)](PROJECTS.md)
 
-SmartForestry is an interactive analytics dashboard and automated data integration client designed for forest harvesting and forwarding operations (Arauco / Komatsu Forest). It interfaces directly with the **Komatsu MaxiFleet REST API (v1.0)** to retrieve, parse, visualize, and export **StanForD 2010 XML** files (`.mom`, `.hpr`, `.fpr`) and manage machine instructions (`.pin`).
+SmartForestry is an interactive analytics dashboard and automated data integration client designed for forest harvesting and forwarding operations (Arauco / Komatsu Forest). It interfaces directly with the **Komatsu MaxiFleet REST API (v1.0)** to retrieve, parse, visualize, and export **StanForD 2010 XML** files (`.mom`, `.hpr`, `.fpr`) and manage machine instructions (`.pin`). For development roadmap, sprint milestones, and issue tracking, see [PROJECTS.md](PROJECTS.md).
 
 ---
 
